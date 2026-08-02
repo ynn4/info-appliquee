@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Informatique Appliquée — ~/curriculum</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="term">
+        <div class="term-bar">
+          <span class="term-title"
+            >user<span class="hi">@</span>localhost<span class="hi">:</span
+            >~/informatique-appliquee</span
+          >
+          <span class="win-controls"
+            ><span>&#95;</span><span>&#9633;</span><span>&#10005;</span></span
+          >
+        </div>
+        <div class="term-body">
+          <pre id="boot"></pre>
+          <div class="neofetch" id="neofetch">
+            <div class="nf-logo" id="nfLogo"></div>
+            <div class="nf-info">
+              <div><span class="key">OS</span>: Informatique Appliquée</div>
+              <div><span class="key">Host</span>: FSAC — UH2C</div>
+              <div><span class="key">Kernel</span>: Tronc-Commun-National</div>
+              <div><span class="key">Uptime</span>: <b>S1 → S4</b></div>
+              <div><span class="key">Packages</span>: <b>28</b> (modules)</div>
+              <div><span class="key">Shell</span>: zsh</div>
+              <div class="nf-bar">
+                <span style="background: var(--amber)"></span
+                ><span style="background: var(--cyan)"></span>
+                <span style="background: var(--muted)"></span
+                ><span style="background: var(--text)"></span>
+                <span style="background: var(--amber)"></span
+                ><span style="background: var(--cyan)"></span>
+              </div>
+            </div>
+          </div>
+
+          <header class="hero">
+            <div class="eyebrow">FSAC · Université Hassan II de Casablanca</div>
+            <h1>
+              ~/<span class="amber">Informatique-Appliquée</span
+              ><span class="path-sep">/S1→S4</span>
+            </h1>
+            <p class="sub">
+              Tronc commun national — supports de cours, TD et ressources
+              classés par semestre. Cliquez un module pour ouvrir son dossier
+              Drive.
+            </p>
+            <div class="meta-row">
+              <span><b>7</b> modules / semestre en moyenne</span>
+              <span><b>28</b> modules au total</span>
+              <span>Faculté des Sciences Ain Chock — UH2C</span>
+            </div>
+          </header>
+
+          <div class="shell">
+            <div class="shell-log" id="shellLog"></div>
+            <div class="shell-line">
+              <span class="prompt">$</span>
+              <input
+                id="search"
+                type="text"
+                placeholder='find . -name "*python*"  —  Entrée pour exécuter'
+                autocomplete="off"
+                spellcheck="false"
+              />
+            </div>
+            <div class="shell-hint">
+              Commandes : <span>find . -name "*terme*"</span> ·
+              <span>grep terme</span> · <span>ls</span> · <span>clear</span>
+            </div>
+          </div>
+
+          <div class="tree" id="tree"></div>
+          <div class="empty-state" id="empty">
+            — <span class="amber">0 résultats</span> — aucun module ne
+            correspond à cette recherche —
+          </div>
+
+          <footer>
+            <span>drwxr-xr-x · Informatique Appliquée · FSAC</span>
+            <span class="footer-links">
+              <a
+                href="https://github.com/ynn4"
+                target="_blank"
+                rel="noopener noreferrer"
+                >gh/ynn4</a
+              >
+              <a
+                href="https://linkedin.com/in/israe-farissy"
+                target="_blank"
+                rel="noopener noreferrer"
+                >in/israe-farissy</a
+              >
+            </span>
+            <span id="clock"></span>
+          </footer>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
